@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- 바깥 링 (바깥 반지름 27, 안쪽 20) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillType="evenOdd"
+        android:pathData="M27,54A27,27 0 1,0 81,54A27,27 0 1,0 27,54ZM34,54A20,20 0 1,0 74,54A20,20 0 1,0 34,54Z" />
+
+    <!-- 가운데 링 (바깥 반지름 15, 안쪽 9.5) -->
+    <path
+        android:fillAlpha="0.55"
+        android:fillColor="#FFFFFF"
+        android:fillType="evenOdd"
+        android:pathData="M39,54A15,15 0 1,0 69,54A15,15 0 1,0 39,54ZM44.5,54A9.5,9.5 0 1,0 63.5,54A9.5,9.5 0 1,0 44.5,54Z" />
+
+    <!-- 가운데 점 -->
+    <path
+        android:fillColor="#6EA8FF"
+        android:pathData="M48.8,54A5.2,5.2 0 1,0 59.2,54A5.2,5.2 0 1,0 48.8,54Z" />
+</vector>

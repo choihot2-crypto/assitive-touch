@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">어시스티브 터치</string>
+    <string name="app_subtitle">화면 위에 떠 있는 버튼 하나로 홈·최근 앱·화면 캡처를 빠르게 실행하세요.</string>
+
+    <!-- 권한 상태 -->
+    <string name="section_permissions">권한 상태</string>
+    <string name="perm_overlay_title">다른 앱 위에 표시</string>
+    <string name="perm_overlay_desc">화면 위에 플로팅 버튼을 띄우려면 필요해요</string>
+    <string name="perm_accessibility_title">접근성 서비스</string>
+    <string name="perm_accessibility_desc">홈·최근 앱·캡처 같은 동작을 실행하려면 필요해요</string>
+    <string name="btn_open_settings">설정 열기</string>
+    <string name="status_allowed">허용됨</string>
+    <string name="status_needed">필요</string>
+    <string name="status_on">켜짐</string>
+    <string name="status_off">꺼짐</string>
+
+    <!-- 플로팅 버튼 -->
+    <string name="floating_title">플로팅 버튼 켜기</string>
+    <string name="floating_desc">화면 가장자리에 떠 있는 버튼을 켜거나 끕니다.</string>
+    <string name="size_title">버튼 크기</string>
+    <string name="size_small">작게 44</string>
+    <string name="size_normal">보통 54</string>
+    <string name="size_large">크게 64</string>
+    <string name="opacity_title">투명도</string>
+    <string name="opacity_value">%1$d%%</string>
+
+    <!-- 제스처 설정 -->
+    <string name="section_gesture">제스처 설정</string>
+    <string name="gesture_desc">버튼을 한 번, 두 번, 길게 눌렀을 때 실행할 동작을 선택하세요.</string>
+    <string name="gesture_single">한 번 터치</string>
+    <string name="gesture_single_desc">가볍게 한 번 탭했을 때</string>
+    <string name="gesture_double">두 번 터치</string>
+    <string name="gesture_double_desc">0.25초 안에 두 번 탭했을 때</string>
+    <string name="gesture_long">길게 누르기</string>
+    <string name="gesture_long_desc">약 0.45초 동안 누르고 있을 때</string>
+    <string name="gesture_hint">‘두 번 터치’를 ‘없음’으로 두면 한 번 터치가 지연 없이 바로 실행됩니다.</string>
+
+    <!-- 동작 이름 -->
+    <string name="action_quick_panel">퀵 패널 열기</string>
+    <string name="action_home">홈으로 가기</string>
+    <string name="action_home_short">홈</string>
+    <string name="action_recents">최근 앱(이전 앱)</string>
+    <string name="action_recents_short">최근 앱</string>
+    <string name="action_screenshot">화면 캡처</string>
+    <string name="action_screenshot_short">캡처</string>
+    <string name="action_back">뒤로가기</string>
+    <string name="action_back_short">뒤로</string>
+    <string name="action_notifications">알림창 열기</string>
+    <string name="action_notifications_short">알림</string>
+    <string name="action_lock_screen">화면 잠금</string>
+    <string name="action_lock_screen_short">잠금</string>
+    <string name="action_none">없음</string>
+
+    <!-- 사용 방법 -->
+    <string name="section_usage">사용 방법</string>
+    <string name="usage_body">1. 위의 권한 두 가지를 모두 허용하세요.\n2. ‘플로팅 버튼 켜기’를 켜면 화면 가장자리에 동그란 버튼이 나타납니다.\n3. 버튼을 드래그하면 좌우 가장자리에 부드럽게 붙습니다.\n4. 한 번 터치=홈, 두 번 터치=캡처, 길게 누르기=퀵 패널(기본값). 제스처 설정에서 원하는 대로 바꿀 수 있어요.</string>
+    <string name="footer_note">접근성 서비스는 화면 내용을 읽지 않고, 버튼 동작(홈·최근 앱·뒤로가기·알림창·화면 잠금·캡처)만 실행합니다.</string>
+
+    <!-- 접근성 서비스 -->
+    <string name="accessibility_service_label">어시스티브 터치</string>
+    <string name="accessibility_service_description">화면 위 플로팅 버튼의 홈·최근 앱·뒤로가기·알림창·화면 잠금·화면 캡처 동작을 실행하기 위해 접근성 서비스를 사용합니다. 화면 내용은 읽지 않습니다.</string>
+
+    <!-- 알림 -->
+    <string name="notification_channel_name">플로팅 버튼 실행 중</string>
+    <string name="notification_channel_desc">어시스티브 터치 플로팅 버튼이 실행 중임을 알려줍니다.</string>
+    <string name="notification_title">어시스티브 터치</string>
+    <string name="notification_text">화면 위 플로팅 버튼이 켜져 있습니다.</string>
+
+    <!-- 토스트 -->
+    <string name="toast_accessibility_off">접근성 서비스가 꺼져 있어 동작을 실행할 수 없습니다.</string>
+    <string name="toast_action_failed">동작을 실행하지 못했습니다.</string>
+    <string name="toast_notification_granted">알림 권한이 허용되었습니다.</string>
+    <string name="toast_settings_unavailable">설정 화면을 열 수 없습니다.</string>
+
+    <!-- 대화상자 -->
+    <string name="dialog_overlay_title">다른 앱 위에 표시 권한이 필요합니다</string>
+    <string name="dialog_overlay_message">설정에서 ‘어시스티브 터치’의 ‘다른 앱 위에 표시’ 항목을 허용해 주세요.</string>
+    <string name="dialog_accessibility_title">접근성 서비스가 꺼져 있습니다</string>
+    <string name="dialog_accessibility_message">홈·최근 앱·화면 캡처 같은 동작을 실행하려면 접근성 서비스를 켜야 합니다.\n\n설정 → 접근성 → ‘어시스티브 터치’를 켜 주세요.</string>
+    <string name="dialog_accessibility_neutral">버튼만 먼저 켜기</string>
+    <string name="btn_cancel">취소</string>
+</resources>
